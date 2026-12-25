@@ -1,6 +1,6 @@
 cask "sculptforge" do
-  version "0.16.24"
-  sha256 "619fab893318fb6c136c99c685f94e2c5c82295b238dbfb460d3a834ed13c1c6"
+  version "0.16.25"
+  sha256 "515e79d80c8af61c9cf0542cd85dda406789beae5061b4a352a553061e85e8a9"
 
   url "https://github.com/islandmed/SculptForge/releases/download/v#{version}/SculptForge-#{version}-darwin-universal.dmg",
       verified: "github.com/islandmed/SculptForge/"
